@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.68.1](https://github.com/scenario-labs/skills/compare/skills-v0.68.0...skills-v0.68.1) (2026-12-30)
+
+
+### Bug Fixes
+
+* **scenario-comic-creator:** keep book pages inside the book folder ([#661](https://github.com/scenario-labs/skills/issues/661)) ([e873613](https://github.com/scenario-labs/skills/commit/e873613a66c4571f9619fea4b524a8c266913867))
+
+
+### Documentation
+
+* **docs:** add a gallery of 67 results and refresh the README ([#659](https://github.com/scenario-labs/skills/issues/659)) ([97d5988](https://github.com/scenario-labs/skills/commit/97d5988ceb54d6d29fce919bb1e3b199cd93c7f8))
+* **docs:** tell AI agents how to install the skills ([#662](https://github.com/scenario-labs/skills/issues/662)) ([f038858](https://github.com/scenario-labs/skills/commit/f038858ae1ab21c97275c66f59aa5993c6d80822))
+
 ## [0.68.0](https://github.com/scenario-labs/skills/compare/skills-v0.67.0...skills-v0.68.0) (2026-12-29)
 
 
